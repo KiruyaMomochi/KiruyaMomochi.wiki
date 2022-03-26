@@ -141,3 +141,9 @@ https://stackoverflow.com/questions/54794217/opening-port-80-on-oracle-cloud-inf
 3. Modify `BuildCommandLineTemplate` by appending ` -allow-unsupported-compiler`.
 4. Copy all these 4 files into `%PROGRAMFILES%\Microsoft Visual Studio\2022\Preview\Msbuild\Microsoft\VC\v170\BuildCustomizations`.
 5. Try build again.
+
+## .NET
+
+### MAUI
+
+[https://github.com/xamarin/xamarin-android/issues/6735](Document $(JavaSdkDirectory), $(AndroidSdkDirectory), and $(AndroidNdkDirectory))
