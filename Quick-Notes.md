@@ -147,3 +147,13 @@ https://stackoverflow.com/questions/54794217/opening-port-80-on-oracle-cloud-inf
 ### MAUI
 
 [Document $(JavaSdkDirectory), $(AndroidSdkDirectory), and $(AndroidNdkDirectory)](https://github.com/xamarin/xamarin-android/issues/6735)
+
+## Java
+
+### JVM Options
+
+Set `file.encoding=utf-8` to resolve UTF-8 glitch.
+
+```pwsh
+$env:_JAVA_OPTIONS = '-Dfile.encoding=utf-8'
+```
