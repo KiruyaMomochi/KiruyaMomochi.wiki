@@ -157,3 +157,11 @@ Set `file.encoding=utf-8` to resolve UTF-8 glitch.
 ```pwsh
 $env:_JAVA_OPTIONS = '-Dfile.encoding=utf-8'
 ```
+
+## Netboot
+
+### <netboot.xyz>
+
+Important: Tools: -> Utilities -> netboot.xyz tools
+We can set kernel args here, useful for install OpenSUSE on a low memory machine:
+<https://en.opensuse.org/SDB:Installation_with_little_memory>
