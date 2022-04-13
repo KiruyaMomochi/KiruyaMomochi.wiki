@@ -185,10 +185,12 @@ We can set kernel args here, useful for install OpenSUSE on a low memory machine
 
 ### Congestion Control
 
-Get all possible options
+Get all feasible options
 
 ```bash
 sysctl net.ipv4.tcp_available_congestion_control
 ```
 
+### Kernel parameters
 
+Edit `/etc/sysctl.d/99-some-name.conf` or `/etc/sysctl.conf`.
