@@ -166,3 +166,29 @@ Important: Tools: -> Utilities -> netboot.xyz tools
 
 We can set kernel args here, useful for install OpenSUSE on a low memory machine:
 <https://en.opensuse.org/SDB:Installation_with_little_memory>
+
+## Caddy
+
+### Use h2c
+
+```Caddyfile
+{
+	servers :80 {
+		protocol {
+			allow_h2c
+		}
+	}
+}
+```
+
+## Linux
+
+### Congestion Control
+
+Get all possible options
+
+```bash
+sysctl net.ipv4.tcp_available_congestion_control
+```
+
+
