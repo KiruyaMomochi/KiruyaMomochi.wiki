@@ -1,1 +1,0 @@
-I just want to keep everything simple. Try to find something I can easily write and update. Wiki seems great.
